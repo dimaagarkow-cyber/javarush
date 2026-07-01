@@ -1,6 +1,7 @@
 package ru.javarush.agarkov.cryptoanalizer;
 
 import ru.javarush.agarkov.cryptoanalizer.controllers.MainController;
+import ru.javarush.agarkov.cryptoanalizer.entity.Result;
 import ru.javarush.agarkov.cryptoanalizer.exceptions.AppException;
 
 import java.util.Arrays;
